@@ -4,7 +4,7 @@ on:
     branches: [android-app]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -18,9 +18,17 @@ jobs:
         with:
           gradle-version: '8.7'
       - uses: android-actions/setup-android@v3
-      - run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
+        with:
+          packages: platform-tools platforms;android-34 build-tools;34.0.0
       - run: gradle -p android assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: Nour-Rahma-Android
           path: android/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publish installable APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk Nour-Rahma.apk
+          gh release create android-v1.0 Nour-Rahma.apk --target "$GITHUB_SHA" --title "Nour & Rahma Android" --notes "Personal Android countdown and home screen widget. Debug-signed APK." || gh release upload android-v1.0 Nour-Rahma.apk --clobber
