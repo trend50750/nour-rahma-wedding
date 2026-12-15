@@ -1,0 +1,2 @@
+# نور ورحمة — Android
+Native Android app, API 24+. Offline countdown, target 20 March 2027 00:00 Cairo. The home widget uses Android Chronometer for live total hours/minutes/seconds and a periodically refreshed approximate day count. Android may delay the final alarm or periodic updates. The app shows four separate exact fields. Build with JDK 17, Gradle 8.7 and SDK 34: gradle -p android assembleDebug. The APK is debug-signed for personal sideloading. No permissions or tracking. The website remains on main.

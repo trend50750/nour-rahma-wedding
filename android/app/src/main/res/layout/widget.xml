@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="12dp" android:background="@drawable/widget_bg">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="نور ♡ رحمة" android:textColor="#E6B99E" android:textSize="20sp"/>
+<TextView android:id="@+id/widget_days" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="#FFF0E5" android:textSize="19sp"/>
+<Chronometer android:id="@+id/widget_timer" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layoutDirection="ltr" android:textDirection="ltr" android:fontFamily="sans-serif-medium" android:textSize="24sp" android:textColor="#FFF0E5" android:countDown="true"/>
+<TextView android:id="@+id/widget_caption" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="إجمالي الساعات : الدقائق : الثواني" android:textColor="#E8BBC7" android:textSize="11sp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="20 . 03 . 2027" android:textColor="#E6B99E" android:textSize="12sp"/>
+</LinearLayout>
