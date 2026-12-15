@@ -31,4 +31,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp android/app/build/outputs/apk/debug/app-debug.apk Nour-Rahma.apk
-          gh release create android-v1.0 Nour-Rahma.apk --target "$GITHUB_SHA" --title "Nour & Rahma Android" --notes "Personal Android countdown and home screen widget. Debug-signed APK." || gh release upload android-v1.0 Nour-Rahma.apk --clobber
+          gh release create android-v1.1 Nour-Rahma.apk --target "$GITHUB_SHA" --title "Nour & Rahma Android" --notes "Glass-style compact home widget, larger typography. Debug-signed APK." || gh release upload android-v1.1 Nour-Rahma.apk --clobber
